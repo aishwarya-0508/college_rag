@@ -1,0 +1,24 @@
+GREENFIELD COLLEGE - B.TECH COMPUTER SCIENCE SYLLABUS 2025
+Version: 1.0 | Year: 2025 | Department: Computer Science | Last Updated: June 2025
+
+SEMESTER 3
+
+DATA STRUCTURES (CS301)
+Credits: 4 | Hours: 4 Theory + 2 Lab
+Prerequisites: Introduction to Programming (CS101), Discrete Mathematics (MA201)
+Topics: Arrays, Linked Lists, Stacks, Queues, Trees, Graphs, Hashing, Sorting, Searching.
+
+COMPUTER ORGANIZATION (CS302)
+Credits: 4 | Hours: 4 Theory + 2 Lab
+Prerequisites: Digital Electronics (EC201)
+Topics: Number systems, CPU organization, Memory hierarchy, Pipelining.
+
+OPERATING SYSTEMS (CS303)
+Credits: 4 | Hours: 4 Theory
+Prerequisites: Introduction to Programming (CS101)
+Topics: Process management, Scheduling, Memory management, File systems, Deadlock.
+
+DATABASE MANAGEMENT SYSTEMS (CS304)
+Credits: 4 | Hours: 3 Theory + 3 Lab
+Prerequisites: Data Structures (CS301)
+Topics: ER model, SQL, Normalization, Transaction management, Indexing.

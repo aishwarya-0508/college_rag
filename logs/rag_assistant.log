@@ -1,0 +1,422 @@
+2026-03-14 07:00:51,000 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-14 07:00:51,089 [INFO] utils.loaders: Total blocks loaded: 5
+2026-03-14 07:00:51,090 [INFO] src.chunking: Total chunks: 16
+2026-03-14 07:00:51,090 [INFO] src.embeddings: Embedding 16 chunks...
+2026-03-14 07:01:57,292 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-14 07:01:57,298 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-14 07:01:57,298 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-14 07:02:01,493 [INFO] src.vector_store: Added 16 chunks to ChromaDB.
+2026-03-14 07:02:01,515 [INFO] src.ingest: Done. Total chunks in store: 16
+2026-03-14 07:04:11,867 [INFO] src.rag_pipeline: RAG query: 'what is minimum attendance required for semester exams'
+2026-03-14 07:04:11,868 [INFO] src.retriever: Retrieving for: 'what is minimum attendance required for semester exams'
+2026-03-14 07:04:33,666 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-14 07:04:33,674 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-14 07:04:33,675 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-14 07:04:34,262 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-14 07:04:34,426 [INFO] src.rag_pipeline: Loading local LLM: google/flan-t5-base
+2026-03-14 07:04:37,049 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/google/flan-t5-base/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 07:04:37,093 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/flan-t5-base/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:04:49,533 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-14 07:04:49,582 [INFO] src.vector_store: Collection reset.
+2026-03-14 07:04:49,590 [INFO] utils.loaders: Total blocks loaded: 5
+2026-03-14 07:04:49,591 [INFO] src.chunking: Total chunks: 16
+2026-03-14 07:04:49,591 [INFO] src.embeddings: Embedding 16 chunks...
+2026-03-14 07:04:50,461 [INFO] src.vector_store: Added 16 chunks to ChromaDB.
+2026-03-14 07:04:50,488 [INFO] src.ingest: Done. Total chunks in store: 16
+2026-03-14 07:04:52,964 [INFO] src.rag_pipeline: RAG query: 'what is minimum attendance required for semester exams'
+2026-03-14 07:04:52,964 [INFO] src.retriever: Retrieving for: 'what is minimum attendance required for semester exams'
+2026-03-14 07:04:53,017 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-14 07:04:53,017 [INFO] src.rag_pipeline: Loading local LLM: google/flan-t5-base
+2026-03-14 07:04:53,427 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/google/flan-t5-base/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 07:04:53,429 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-03-14 07:04:53,466 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/flan-t5-base/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:07:50,932 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-14 07:07:50,933 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-14 07:07:50,992 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-14 07:07:50,993 [INFO] src.rag_pipeline: Loading local LLM: google/flan-t5-base
+2026-03-14 07:07:52,033 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/google/flan-t5-base/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-03-14 07:07:52,081 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google/flan-t5-base/7bcac572ce56db69c1ea7c8af255c5d7c9672fc2/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:08:44,106 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-14 07:08:44,107 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-14 07:09:00,674 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-14 07:09:00,683 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-14 07:09:00,683 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-14 07:09:01,227 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-14 07:09:01,371 [INFO] src.rag_pipeline: Loading local LLM: gpt2
+2026-03-14 07:09:02,413 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:09:02,738 [INFO] httpx: HTTP Request: GET https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:09:04,441 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:09:16,984 [INFO] httpx: HTTP Request: GET https://huggingface.co/api/models/openai-community/gpt2/xet-read-token/607a30d783dfa663caf39e06633721c8d4cfcd7e "HTTP/1.1 200 OK"
+2026-03-14 07:10:39,975 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:11:31,656 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-14 07:11:31,658 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-14 07:11:31,742 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-14 07:11:31,743 [INFO] src.rag_pipeline: Loading local LLM: gpt2
+2026-03-14 07:11:31,862 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-14 07:11:31,863 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-14 07:11:31,929 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-14 07:11:31,930 [INFO] src.rag_pipeline: Loading local LLM: gpt2
+2026-03-14 07:11:32,058 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-14 07:11:32,061 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-14 07:11:32,132 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-14 07:11:32,133 [INFO] src.rag_pipeline: Loading local LLM: gpt2
+2026-03-14 07:11:34,342 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:11:34,624 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:11:34,850 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:11:34,851 [WARNING] huggingface_hub.utils._http: Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-03-14 07:11:35,068 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:11:35,259 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:11:35,508 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:12:06,730 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:12:07,038 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:12:18,317 [INFO] src.rag_pipeline: RAG query: 'minimum attendance for semester'
+2026-03-14 07:12:18,318 [INFO] src.retriever: Retrieving for: 'minimum attendance for semester'
+2026-03-14 07:12:18,408 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-14 07:12:18,408 [INFO] src.rag_pipeline: Loading local LLM: gpt2
+2026-03-14 07:12:18,810 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:12:19,128 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:13:25,441 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:14:45,180 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:19:25,082 [INFO] src.rag_pipeline: RAG query: 'minimum attendance for semester'
+2026-03-14 07:19:25,083 [INFO] src.retriever: Retrieving for: 'minimum attendance for semester'
+2026-03-14 07:19:25,151 [INFO] src.retriever: Retrieved 1 chunks
+2026-03-14 07:19:25,155 [INFO] src.rag_pipeline: Loading local LLM: gpt2
+2026-03-14 07:19:25,721 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:19:26,130 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:19:26,614 [INFO] src.rag_pipeline: RAG query: 'minimum attendance for semester'
+2026-03-14 07:19:26,615 [INFO] src.retriever: Retrieving for: 'minimum attendance for semester'
+2026-03-14 07:19:26,699 [INFO] src.retriever: Retrieved 1 chunks
+2026-03-14 07:19:26,700 [INFO] src.rag_pipeline: Loading local LLM: gpt2
+2026-03-14 07:19:27,153 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/config.json "HTTP/1.1 200 OK"
+2026-03-14 07:19:27,563 [INFO] httpx: HTTP Request: HEAD https://huggingface.co/gpt2/resolve/main/model.safetensors "HTTP/1.1 302 Found"
+2026-03-14 07:21:59,281 [INFO] src.rag_pipeline: RAG query: 'minimum attendance for semesters'
+2026-03-14 07:21:59,283 [INFO] src.retriever: Retrieving for: 'minimum attendance for semesters'
+2026-03-14 07:22:21,788 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-14 07:22:21,800 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-14 07:22:21,801 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-14 07:22:22,361 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-14 07:23:10,816 [INFO] src.rag_pipeline: RAG query: 'when does next semester start'
+2026-03-14 07:23:10,817 [INFO] src.retriever: Retrieving for: 'when does next semester start'
+2026-03-14 07:23:10,880 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-14 07:25:36,618 [INFO] src.rag_pipeline: RAG query: 'Explain all scholarship options available'
+2026-03-14 07:25:36,619 [INFO] src.retriever: Retrieving for: 'Explain all scholarship options available'
+2026-03-14 07:25:36,683 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-14 07:27:05,682 [INFO] src.rag_pipeline: RAG query: 'tell me the credits for datastructures'
+2026-03-14 07:27:05,682 [INFO] src.retriever: Retrieving for: 'tell me the credits for datastructures'
+2026-03-14 07:27:05,760 [INFO] src.retriever: Retrieved 0 chunks
+2026-03-14 07:27:20,516 [INFO] src.rag_pipeline: RAG query: 'tell me the credits for datastructures'
+2026-03-14 07:27:20,517 [INFO] src.retriever: Retrieving for: 'tell me the credits for datastructures'
+2026-03-14 07:27:20,573 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-14 07:27:31,938 [INFO] src.rag_pipeline: RAG query: 'tell me the credits for data structures'
+2026-03-14 07:27:31,939 [INFO] src.retriever: Retrieving for: 'tell me the credits for data structures'
+2026-03-14 07:27:32,004 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-14 07:27:47,305 [INFO] src.rag_pipeline: RAG query: 'tell me the credits for data structures alone'
+2026-03-14 07:27:47,306 [INFO] src.retriever: Retrieving for: 'tell me the credits for data structures alone'
+2026-03-14 07:27:47,358 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-14 07:27:55,055 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-14 07:27:55,144 [INFO] src.vector_store: Collection reset.
+2026-03-14 07:27:55,149 [INFO] utils.loaders: Total blocks loaded: 5
+2026-03-14 07:27:55,149 [INFO] src.chunking: Total chunks: 16
+2026-03-14 07:27:55,150 [INFO] src.embeddings: Embedding 16 chunks...
+2026-03-14 07:27:56,274 [INFO] src.vector_store: Added 16 chunks to ChromaDB.
+2026-03-14 07:27:56,298 [INFO] src.ingest: Done. Total chunks in store: 16
+2026-03-14 07:28:32,789 [INFO] src.rag_pipeline: RAG query: 'is the student with 1 backlog eligible for placements'
+2026-03-14 07:28:32,790 [INFO] src.retriever: Retrieving for: 'is the student with 1 backlog eligible for placements'
+2026-03-14 07:28:32,860 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-14 07:31:05,680 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-14 07:31:05,723 [INFO] src.vector_store: Collection reset.
+2026-03-14 07:31:05,768 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-14 07:31:05,769 [INFO] src.chunking: Total chunks: 20
+2026-03-14 07:31:05,771 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-14 07:31:06,946 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-14 07:31:06,977 [INFO] src.ingest: Done. Total chunks in store: 20
+2026-03-14 07:31:22,405 [INFO] src.rag_pipeline: RAG query: 'intro to fee structures'
+2026-03-14 07:31:22,407 [INFO] src.retriever: Retrieving for: 'intro to fee structures'
+2026-03-14 07:31:22,472 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-14 07:31:38,907 [INFO] src.rag_pipeline: RAG query: 'intro to fee structure'
+2026-03-14 07:31:38,908 [INFO] src.retriever: Retrieving for: 'intro to fee structure'
+2026-03-14 07:31:38,963 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-21 13:08:17,118 [INFO] src.rag_pipeline: RAG query: 'is there any fine for library'
+2026-03-21 13:08:17,120 [INFO] src.retriever: Retrieving for: 'is there any fine for library'
+2026-03-21 13:11:30,677 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 13:11:30,687 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 13:11:30,688 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 13:11:31,925 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-21 21:42:22,557 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 21:42:22,698 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 21:42:22,698 [INFO] src.chunking: Total chunks: 20
+2026-03-21 21:42:22,699 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 21:42:22,880 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 21:42:22,887 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 21:42:22,889 [INFO] src.chunking: Total chunks: 20
+2026-03-21 21:42:22,896 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 21:42:23,882 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 21:42:23,891 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 21:42:23,892 [INFO] src.chunking: Total chunks: 20
+2026-03-21 21:42:23,892 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 21:43:42,592 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 21:43:42,592 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 21:43:42,592 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 21:43:42,617 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 21:43:42,617 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 21:43:42,617 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 21:43:42,618 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 21:43:42,618 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 21:43:42,619 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 21:43:48,880 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 21:43:49,707 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 21:43:50,171 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 21:43:50,194 [INFO] src.ingest: Done. Total chunks in store: 80
+2026-03-21 21:43:50,198 [INFO] src.ingest: Done. Total chunks in store: 80
+2026-03-21 21:43:50,619 [INFO] src.ingest: Done. Total chunks in store: 80
+2026-03-21 22:01:31,006 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 22:01:31,020 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 22:01:31,020 [INFO] src.chunking: Total chunks: 20
+2026-03-21 22:01:31,020 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 22:01:34,815 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 22:01:34,817 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 22:01:34,817 [INFO] src.chunking: Total chunks: 20
+2026-03-21 22:01:34,818 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 22:01:51,922 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 22:01:51,923 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 22:01:51,941 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 22:01:51,941 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 22:01:51,942 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 22:01:51,942 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 22:01:54,405 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 22:01:54,422 [INFO] src.ingest: Done. Total chunks in store: 100
+2026-03-21 22:01:54,736 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 22:01:54,751 [INFO] src.ingest: Done. Total chunks in store: 120
+2026-03-21 22:05:35,160 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 22:05:35,233 [INFO] src.vector_store: Collection reset.
+2026-03-21 22:05:35,236 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 22:05:35,236 [INFO] src.chunking: Total chunks: 20
+2026-03-21 22:05:35,236 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 22:05:50,493 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 22:05:50,498 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 22:05:50,498 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 22:05:52,138 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 22:05:52,158 [INFO] src.ingest: Done. Total chunks in store: 20
+2026-03-21 22:05:55,227 [INFO] src.rag_pipeline: RAG query: 'Library fine rules?'
+2026-03-21 22:05:55,228 [INFO] src.retriever: Retrieving for: 'Library fine rules?'
+2026-03-21 22:05:55,312 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-21 23:06:58,685 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:06:58,689 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:06:58,690 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:06:58,690 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:07:00,127 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:07:00,138 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:07:00,139 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:07:00,140 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:07:19,615 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:07:19,616 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:07:19,638 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 23:07:19,639 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 23:07:19,639 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:07:19,640 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:07:21,890 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:07:21,907 [INFO] src.ingest: Done. Total chunks in store: 40
+2026-03-21 23:07:22,292 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:07:22,307 [INFO] src.ingest: Done. Total chunks in store: 60
+2026-03-21 23:20:22,352 [INFO] src.rag_pipeline: RAG query: 'Placement eligibility with 1 backlog?'
+2026-03-21 23:20:22,353 [INFO] src.retriever: Retrieving for: 'Placement eligibility with 1 backlog?'
+2026-03-21 23:20:38,448 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:20:38,456 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 23:20:38,457 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:20:39,040 [INFO] src.retriever: Retrieved 0 chunks
+2026-03-21 23:20:52,537 [INFO] src.rag_pipeline: RAG query: 'Scholarships for 2nd year?'
+2026-03-21 23:20:52,538 [INFO] src.retriever: Retrieving for: 'Scholarships for 2nd year?'
+2026-03-21 23:20:52,586 [INFO] src.retriever: Retrieved 0 chunks
+2026-03-21 23:20:58,375 [INFO] src.rag_pipeline: RAG query: 'Library fine rules?'
+2026-03-21 23:20:58,376 [INFO] src.retriever: Retrieving for: 'Library fine rules?'
+2026-03-21 23:20:58,433 [INFO] src.retriever: Retrieved 0 chunks
+2026-03-21 23:21:04,164 [INFO] src.rag_pipeline: RAG query: 'When does next semester start?'
+2026-03-21 23:21:04,165 [INFO] src.retriever: Retrieving for: 'When does next semester start?'
+2026-03-21 23:21:04,222 [INFO] src.retriever: Retrieved 0 chunks
+2026-03-21 23:21:12,832 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams?'
+2026-03-21 23:21:12,833 [INFO] src.retriever: Retrieving for: 'Minimum attendance for exams?'
+2026-03-21 23:21:12,882 [INFO] src.retriever: Retrieved 0 chunks
+2026-03-21 23:21:25,475 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:25,534 [INFO] src.vector_store: Collection reset.
+2026-03-21 23:21:25,541 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:25,542 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:25,543 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:26,631 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:26,650 [INFO] src.ingest: Done. Total chunks in store: 20
+2026-03-21 23:21:28,814 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams?'
+2026-03-21 23:21:37,810 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:37,815 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:37,815 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:37,816 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:38,829 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:38,847 [INFO] src.ingest: Done. Total chunks in store: 40
+2026-03-21 23:21:41,013 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:41,017 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:41,018 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:41,018 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:42,032 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:42,043 [INFO] src.ingest: Done. Total chunks in store: 60
+2026-03-21 23:21:42,681 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:42,685 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:42,685 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:42,686 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:42,882 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:42,888 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:42,889 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:42,890 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:43,492 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:43,501 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:43,502 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:43,508 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:44,453 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:44,472 [INFO] src.ingest: Done. Total chunks in store: 80
+2026-03-21 23:21:45,073 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:45,091 [INFO] src.ingest: Done. Total chunks in store: 100
+2026-03-21 23:21:45,877 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:45,890 [INFO] src.ingest: Done. Total chunks in store: 120
+2026-03-21 23:21:46,489 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:46,502 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:46,503 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:46,503 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:46,952 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:46,957 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:46,958 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:46,959 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:47,827 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:47,847 [INFO] src.ingest: Done. Total chunks in store: 140
+2026-03-21 23:21:48,168 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:48,174 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:48,175 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:48,175 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:48,798 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:48,815 [INFO] src.ingest: Done. Total chunks in store: 160
+2026-03-21 23:21:49,615 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:49,625 [INFO] src.ingest: Done. Total chunks in store: 180
+2026-03-21 23:21:51,940 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-21 23:21:52,006 [INFO] src.vector_store: Collection reset.
+2026-03-21 23:21:52,010 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-21 23:21:52,010 [INFO] src.chunking: Total chunks: 20
+2026-03-21 23:21:52,011 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-21 23:21:53,136 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-21 23:21:53,157 [INFO] src.ingest: Done. Total chunks in store: 20
+2026-03-21 23:21:54,317 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams?'
+2026-03-21 23:24:07,094 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams?'
+2026-03-21 23:24:07,095 [INFO] src.retriever: Retrieving for: 'Minimum attendance for exams?'
+2026-03-21 23:24:24,596 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:24:24,604 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 23:24:24,605 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:24:25,172 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-21 23:25:31,897 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams?'
+2026-03-21 23:25:31,898 [INFO] src.retriever: Retrieving for: 'Minimum attendance for exams?'
+2026-03-21 23:25:31,951 [INFO] src.retriever: Retrieved 2 chunks
+2026-03-21 23:30:06,108 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams?'
+2026-03-21 23:30:06,110 [INFO] src.retriever: Retrieving for: 'Minimum attendance for exams?'
+2026-03-21 23:30:28,281 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:30:28,290 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-21 23:30:28,291 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-21 23:30:29,403 [INFO] src.retriever: Retrieved 7 chunks
+2026-03-22 13:29:36,750 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 13:29:36,834 [INFO] src.vector_store: Collection reset.
+2026-03-22 13:29:36,842 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-22 13:29:36,842 [INFO] src.chunking: Total chunks: 20
+2026-03-22 13:29:36,843 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-22 13:29:49,231 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 13:29:49,290 [INFO] src.vector_store: Collection reset.
+2026-03-22 13:29:49,302 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-22 13:29:49,303 [INFO] src.chunking: Total chunks: 20
+2026-03-22 13:29:49,303 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-22 13:29:49,926 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 13:29:49,963 [INFO] src.vector_store: Collection reset.
+2026-03-22 13:29:50,031 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-22 13:29:50,031 [INFO] src.chunking: Total chunks: 20
+2026-03-22 13:29:50,032 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-22 13:30:05,218 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 13:30:05,239 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-22 13:30:05,239 [INFO] src.chunking: Total chunks: 20
+2026-03-22 13:30:05,242 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-22 13:30:07,391 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:30:07,392 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:30:07,392 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:30:07,392 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:30:07,428 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 13:30:07,428 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:30:07,432 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 13:30:07,433 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:30:07,443 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 13:30:07,443 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 13:30:07,444 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:30:07,445 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:30:16,255 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-22 13:30:16,369 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-22 13:30:16,493 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-22 13:30:16,623 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-22 13:30:16,636 [INFO] src.ingest: Done. Total chunks in store: 80
+2026-03-22 13:30:16,642 [INFO] src.ingest: Done. Total chunks in store: 80
+2026-03-22 13:30:17,632 [INFO] src.ingest: Done. Total chunks in store: 80
+2026-03-22 13:30:17,788 [INFO] src.ingest: Done. Total chunks in store: 80
+2026-03-22 13:30:28,239 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 13:30:28,279 [INFO] utils.loaders: Total blocks loaded: 7
+2026-03-22 13:30:28,280 [INFO] src.chunking: Total chunks: 23
+2026-03-22 13:30:28,281 [INFO] src.embeddings: Embedding 23 chunks...
+2026-03-22 13:30:29,957 [INFO] src.vector_store: Added 23 chunks to ChromaDB.
+2026-03-22 13:30:29,973 [INFO] src.ingest: Done. Total chunks in store: 103
+2026-03-22 13:41:58,427 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 13:41:58,547 [INFO] src.vector_store: Collection reset.
+2026-03-22 13:41:58,688 [INFO] utils.loaders: Total blocks loaded: 7
+2026-03-22 13:41:58,689 [INFO] src.chunking: Total chunks: 23
+2026-03-22 13:41:58,689 [INFO] src.embeddings: Embedding 23 chunks...
+2026-03-22 13:43:14,013 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:43:14,020 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 13:43:14,021 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 13:43:17,095 [INFO] src.vector_store: Added 23 chunks to ChromaDB.
+2026-03-22 13:43:17,120 [INFO] src.ingest: Done. Total chunks in store: 23
+2026-03-22 13:43:38,133 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 13:43:38,138 [INFO] utils.loaders: Total blocks loaded: 7
+2026-03-22 13:43:38,138 [INFO] src.chunking: Total chunks: 23
+2026-03-22 13:43:38,139 [INFO] src.embeddings: Embedding 23 chunks...
+2026-03-22 13:43:39,378 [INFO] src.vector_store: Added 23 chunks to ChromaDB.
+2026-03-22 13:43:39,393 [INFO] src.ingest: Done. Total chunks in store: 46
+2026-03-22 14:13:25,633 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-22 14:13:25,642 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-22 14:13:26,286 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-22 14:13:26,287 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-22 14:13:35,052 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-22 14:13:35,053 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-22 14:13:53,289 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:13:53,289 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:13:53,289 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:13:53,319 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 14:13:53,319 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 14:13:53,319 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 14:13:53,320 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:13:53,320 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:13:53,321 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:13:55,302 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-22 14:13:55,302 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-22 14:13:55,303 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-22 14:18:33,231 [INFO] src.rag_pipeline: RAG query: 'minimum attendance'
+2026-03-22 14:18:33,233 [INFO] src.retriever: Retrieving for: 'minimum attendance'
+2026-03-22 14:18:52,334 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:18:52,348 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 14:18:52,350 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:18:52,945 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-22 14:22:11,190 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 14:22:11,282 [INFO] src.vector_store: Collection reset.
+2026-03-22 14:22:11,293 [INFO] utils.loaders: Total blocks loaded: 7
+2026-03-22 14:22:11,293 [INFO] src.chunking: Total chunks: 23
+2026-03-22 14:22:11,294 [INFO] src.embeddings: Embedding 23 chunks...
+2026-03-22 14:22:28,237 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:22:28,245 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 14:22:28,245 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 14:22:30,055 [INFO] src.vector_store: Added 23 chunks to ChromaDB.
+2026-03-22 14:22:30,071 [INFO] src.ingest: Done. Total chunks in store: 23
+2026-03-22 14:23:15,926 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-22 14:23:15,932 [INFO] utils.loaders: Total blocks loaded: 7
+2026-03-22 14:23:15,933 [INFO] src.chunking: Total chunks: 23
+2026-03-22 14:23:15,933 [INFO] src.embeddings: Embedding 23 chunks...
+2026-03-22 14:23:17,200 [INFO] src.vector_store: Added 23 chunks to ChromaDB.
+2026-03-22 14:23:17,224 [INFO] src.ingest: Done. Total chunks in store: 46
+2026-03-22 15:53:15,635 [INFO] src.rag_pipeline: RAG query: 'minimum attendence
+'
+2026-03-22 15:53:15,637 [INFO] src.retriever: Retrieving for: 'minimum attendence
+'

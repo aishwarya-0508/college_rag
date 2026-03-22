@@ -1,0 +1,38 @@
+GREENFIELD COLLEGE - FEE STRUCTURE 2025-26
+Version: 1.0 | Year: 2025 | Department: General | Last Updated: June 2025
+
+TUITION FEES
+B.Tech (All Branches): Rs. 85,000 per semester
+BCA: Rs. 45,000 per semester
+BBA: Rs. 40,000 per semester
+MBA: Rs. 95,000 per semester
+MCA: Rs. 55,000 per semester
+
+HOSTEL FEES
+Single Occupancy Room: Rs. 45,000 per semester
+Double Occupancy Room: Rs. 30,000 per semester
+Triple Occupancy Room: Rs. 22,000 per semester
+Hostel Mess Charges: Rs. 18,000 per semester
+
+OTHER FEES
+Library Fee: Rs. 2,000 per year
+Laboratory Fee: Rs. 3,500 per semester
+Examination Fee: Rs. 1,500 per semester
+Sports Fee: Rs. 1,000 per year
+Student Activity Fund: Rs. 500 per year
+Identity Card Fee: Rs. 200 one time
+
+PAYMENT DEADLINES
+First semester fee due: 30th June 2025
+Second semester fee due: 30th November 2025
+Late payment fine: Rs. 100 per day after due date
+
+FEE CONCESSION
+SC/ST students get 50% concession on tuition fee with valid caste certificate.
+Students with more than 90% in Class XII get 10% concession on tuition fee.
+Siblings studying in the same college get 5% concession each.
+
+REFUND POLICY
+Withdrawal before commencement of classes: 100% refund minus Rs. 1000 processing fee.
+Withdrawal within 30 days of class commencement: 50% refund.
+Withdrawal after 30 days: No refund.
