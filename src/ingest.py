@@ -5,6 +5,7 @@ from utils.config import DATA_DIR, LOG_FILE, LOG_LEVEL
 from src.chunking import chunk_documents
 from src.embeddings import embed_chunks
 from src.vector_store import add_chunks_to_store, reset_collection, collection_count
+from src.keyword_search import build_index
 
 os.makedirs(os.path.dirname(LOG_FILE), exist_ok=True)
 logging.basicConfig(level=getattr(logging, LOG_LEVEL, logging.INFO),
@@ -24,7 +25,10 @@ def ingest(data_dir=DATA_DIR, reset=False):
     chunks = chunk_documents(documents)
     chunks = embed_chunks(chunks)
     add_chunks_to_store(chunks)
+    build_index(chunks)
+    logger.info("Keyword index built.")
     logger.info("Done. Total chunks in store: %d", collection_count())
+
 
 if __name__ == "__main__":
     import argparse

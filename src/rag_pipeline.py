@@ -11,6 +11,9 @@ def generate_answer(question, chunks):
     """
     If OpenAI key is set, use GPT. Otherwise extract the answer
     directly from the top retrieved chunk — fast and accurate.
+    
+    Also validates relevance: if answer has too little keyword overlap with question,
+    returns NOT_FOUND_MSG instead of an irrelevant answer.
     """
     if USE_OPENAI and OPENAI_API_KEY:
         import openai
@@ -42,24 +45,53 @@ def generate_answer(question, chunks):
     if not best_chunk:
         return NOT_FOUND_MSG
 
+    # If query asks about subjects, prefer chunks mentioning 'subject(s)'.
+    if "subject" in question.lower():
+        subject_chunks = [c for c in chunks if "subject" in c["text"].lower()]
+        if subject_chunks:
+            # pick best subject chunk by keyword overlap
+            best_subject = None
+            best_subject_score = -1
+            for chunk in subject_chunks:
+                words = set(chunk["text"].lower().split())
+                overlap = len(question_words & words)
+                if overlap > best_subject_score:
+                    best_subject_score = overlap
+                    best_subject = chunk
+            if best_subject:
+                best_chunk = best_subject
+
     # Return a clean excerpt from the best matching chunk
     text = best_chunk["text"].strip()
     # Try to find the most relevant sentence
     sentences = [s.strip() for s in text.replace("\n", " ").split(".") if len(s.strip()) > 20]
     if not sentences:
-        return text[:400]
-
-    # Score sentences by keyword overlap
-    best_sentences = sorted(
-        sentences,
-        key=lambda s: len(set(s.lower().split()) & question_words),
-        reverse=True
-    )
-    # Return top 2-3 most relevant sentences
-    answer = ". ".join(best_sentences[:3]).strip()
-    if not answer.endswith("."):
-        answer += "."
-    return answer
+        answer_text = text[:400]
+    else:
+        # Score sentences by keyword overlap
+        best_sentences = sorted(
+            sentences,
+            key=lambda s: len(set(s.lower().split()) & question_words),
+            reverse=True
+        )
+        # Return top 2-3 most relevant sentences
+        answer_text = ". ".join(best_sentences[:3]).strip()
+        if not answer_text.endswith("."):
+            answer_text += "."
+    
+    # ── Relevance validation: if answer has very little overlap with question, reject it ──
+    answer_words = set(answer_text.lower().split())
+    relevance_overlap = len(question_words & answer_words)
+    
+    # For queries with key intent words (subject, exam, fee, etc.), enforce minimum relevance
+    intent_keywords = {"subject", "exam", "fee", "placement", "attendance", "library", "hostel", "scholarship"}
+    query_has_intent = any(kw in question.lower() for kw in intent_keywords)
+    
+    if query_has_intent and relevance_overlap < 2:
+        # Not enough keyword match; answer is likely irrelevant
+        return NOT_FOUND_MSG
+    
+    return answer_text
 
 def format_citations(chunks):
     citations, seen = [], set()

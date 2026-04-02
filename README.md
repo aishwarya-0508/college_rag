@@ -1,50 +1,110 @@
-# College Student Knowledge Assistant (RAG)
+# University Handbook Search 101 + Retrieval Evaluation
 
-## Setup
+A production-ready Streamlit app for university handbook retrieval using:
+- document upload and indexing
+- keyword IR (inverted index + TF-IDF style ranking)
+- LangChain custom retriever
+- agentic query coaching
+- retrieval evaluation (precision/recall/F1)
+- searchable logs
+
+## Folder Structure
+
+```text
+college_rag_assistant/
+├── ui/
+│   └── app.py
+├── src/
+│   ├── chunking.py
+│   ├── embeddings.py
+│   ├── evaluation.py
+│   ├── ingest.py
+│   ├── keyword_search.py
+│   ├── langchain_retriever.py
+│   ├── metadata_filter.py
+│   ├── query_logs.py
+│   ├── rag_pipeline.py
+│   ├── retriever.py
+│   └── vector_store.py
+├── utils/
+│   ├── config.py
+│   └── loaders.py
+├── data/
+├── requirements.txt
+└── README.md
+```
+
+## Features Included
+
+- Upload multiple files (`PDF`, `DOCX`, `TXT`, `HTML`)
+- Metadata extraction (`filename`, inferred `category`, inferred `year`)
+- Preprocessing controls:
+  - stop-word removal toggle
+  - lemmatization toggle
+- Inverted index with term frequencies
+- Ranked retrieval + explainability:
+  - matched terms
+  - TF, IDF, contribution breakdown
+  - ranking reason
+- Agentic Search Coach:
+  - weak/no-result detection
+  - query rewrite suggestions
+  - clarification prompts
+- Category filtering
+- Evaluation tab:
+  - 5 default test queries
+  - precision, recall, F1
+  - missed documents
+- Logs tab:
+  - query, results, scores, suggestions
+  - JSON download
+- Workflow visualization:
+  - Upload -> Preprocess -> Index -> Search -> Evaluate
+
+## Installation
 
 ```bash
-# 1. Create virtual environment
+# 1) Create virtual environment
 python -m venv venv
 
-# Windows:
+# 2) Activate environment
+# Windows
 venv\Scripts\activate
-# Mac/Linux:
+# macOS/Linux
 source venv/bin/activate
 
-# 2. Install dependencies
+# 3) Install dependencies
 pip install -r requirements.txt
 ```
 
-## Run
+## Run the App
 
 ```bash
-# Step 1 — Index documents (run once, or after adding new docs)
-pip install -r requirements.txt
+# Optional: re-index all existing files in data/
+python ingest.py --reset
 
-
-# Step 2 — Launch the web app
+# Launch Streamlit app
 streamlit run ui/app.py
 ```
 
-Open http://localhost:8501 in your browser.
+Then open `http://localhost:8501`.
 
-## Re-index after adding new documents
+## How to Use
 
-```bash
-python ingest.py --reset
-```
+1. Go to **Upload & Index** and add 5-10 university documents.
+2. Run indexing (or use sidebar quick index buttons).
+3. Open **Search**, type a query, and run retrieval.
+4. Review:
+   - ranked results
+   - explainability breakdown
+   - coach suggestions
+5. Open **Evaluation** to compute precision/recall/F1.
+6. Open **Logs** to review and download query history.
 
-## Sample Questions
-
-- What is the minimum attendance required for semester exams?
-- What scholarships are available for second year students?
-- What are the prerequisites for Data Structures?
-- When does the next semester start?
-- Is a student with 1 backlog eligible for placements?
-- What is the library fine for late book return?
-
-## Use OpenAI instead of flan-t5
+## Optional OpenAI Usage
 
 1. Set `USE_OPENAI = True` in `utils/config.py`
-2. Uncomment `openai` in `requirements.txt` and run `pip install openai`
-3. Set env variable: `set OPENAI_API_KEY=sk-...`  (Windows)
+2. Install OpenAI package (if not present): `pip install openai`
+3. Set API key:
+   - Windows (PowerShell): `$env:OPENAI_API_KEY="sk-..."`
+   - Windows (cmd): `set OPENAI_API_KEY=sk-...`

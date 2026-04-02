@@ -420,3 +420,546 @@
 '
 2026-03-22 15:53:15,637 [INFO] src.retriever: Retrieving for: 'minimum attendence
 '
+2026-03-22 21:21:30,700 [INFO] src.rag_pipeline: RAG query: 'what is the minimum attendance for exams
+'
+2026-03-22 21:21:30,708 [INFO] src.retriever: Retrieving for: 'what is the minimum attendance for exams
+'
+2026-03-22 21:21:34,197 [INFO] src.rag_pipeline: RAG query: 'what is the minimum attendance for exams
+'
+2026-03-22 21:21:34,201 [INFO] src.retriever: Retrieving for: 'what is the minimum attendance for exams
+'
+2026-03-22 21:22:27,337 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 21:22:27,338 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 21:22:27,362 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 21:22:27,362 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-22 21:22:27,362 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 21:22:27,363 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-22 21:22:29,435 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-22 21:22:29,436 [INFO] src.retriever: Retrieved 3 chunks
+2026-03-22 21:22:33,841 [INFO] src.rag_pipeline: RAG query: 'what is the minimum attendance for exams
+'
+2026-03-22 21:22:34,189 [INFO] src.rag_pipeline: RAG query: 'what is the minimum attendance for exams
+'
+2026-03-24 17:30:08,532 [INFO] src.rag_pipeline: RAG query: 'when does next semester starts
+'
+2026-03-24 17:30:08,533 [INFO] src.retriever: Retrieving for: 'when does next semester starts
+'
+2026-03-24 17:31:34,582 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-24 17:31:34,590 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-24 17:31:34,591 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-24 17:31:36,427 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-24 17:51:39,512 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-24 17:51:39,598 [INFO] src.vector_store: Collection reset.
+2026-03-24 17:51:39,727 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-24 17:51:39,728 [INFO] src.chunking: Total chunks: 20
+2026-03-24 17:51:39,728 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-24 17:52:51,409 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-24 17:52:51,416 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-24 17:52:51,416 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-24 17:52:54,379 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-24 17:52:54,401 [INFO] src.ingest: Done. Total chunks in store: 20
+2026-03-24 17:57:38,527 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-24 17:57:38,535 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-24 17:57:38,535 [INFO] src.chunking: Total chunks: 20
+2026-03-24 17:57:38,536 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-24 17:58:01,806 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-24 17:58:01,815 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-24 17:58:01,815 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-24 17:58:03,576 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-24 17:58:03,594 [INFO] src.ingest: Done. Total chunks in store: 40
+2026-03-31 20:59:54,933 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-31 20:59:55,224 [INFO] src.vector_store: Collection reset.
+2026-03-31 20:59:55,328 [INFO] utils.loaders: Total blocks loaded: 6
+2026-03-31 20:59:55,329 [INFO] src.chunking: Total chunks: 20
+2026-03-31 20:59:55,329 [INFO] src.embeddings: Embedding 20 chunks...
+2026-03-31 21:01:59,353 [INFO] src.embeddings: Loading embedding model: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 21:01:59,363 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-31 21:01:59,364 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\AI\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 21:02:02,660 [INFO] src.vector_store: Added 20 chunks to ChromaDB.
+2026-03-31 21:02:02,764 [INFO] src.ingest: Done. Total chunks in store: 20
+2026-03-31 21:02:42,227 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-31 21:02:43,015 [INFO] utils.loaders: Total blocks loaded: 26
+2026-03-31 21:02:43,017 [INFO] src.chunking: Total chunks: 43
+2026-03-31 21:02:43,018 [INFO] src.embeddings: Embedding 43 chunks...
+2026-03-31 21:02:44,909 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-03-31 21:02:44,983 [INFO] src.ingest: Done. Total chunks in store: 63
+2026-03-31 21:02:53,554 [INFO] src.ingest: Starting ingestion from: D:\AI\college_rag_assistant\data
+2026-03-31 21:02:53,874 [INFO] utils.loaders: Total blocks loaded: 26
+2026-03-31 21:02:53,875 [INFO] src.chunking: Total chunks: 43
+2026-03-31 21:02:53,876 [INFO] src.embeddings: Embedding 43 chunks...
+2026-03-31 21:02:55,732 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-03-31 21:02:55,820 [INFO] src.ingest: Done. Total chunks in store: 106
+2026-03-31 21:03:10,667 [INFO] src.rag_pipeline: RAG query: 'what is x.25'
+2026-03-31 21:03:10,667 [INFO] src.retriever: Retrieving for: 'what is x.25'
+2026-03-31 21:03:10,879 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-31 21:04:53,656 [INFO] src.rag_pipeline: RAG query: 'key features of x.25'
+2026-03-31 21:04:53,656 [INFO] src.retriever: Retrieving for: 'key features of x.25'
+2026-03-31 21:04:53,766 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-31 22:11:11,672 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-03-31 22:11:14,150 [INFO] src.vector_store: Collection reset.
+2026-03-31 22:11:16,235 [INFO] utils.loaders: Total blocks loaded: 26
+2026-03-31 22:11:16,236 [INFO] src.chunking: Total chunks: 43
+2026-03-31 22:11:16,236 [INFO] src.embeddings: Embedding 43 chunks...
+2026-03-31 22:11:46,889 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 22:11:46,893 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-31 22:11:46,893 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 22:11:49,211 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-03-31 22:11:49,217 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-03-31 22:11:49,217 [INFO] src.ingest: Keyword index built.
+2026-03-31 22:11:49,239 [INFO] src.ingest: Done. Total chunks in store: 43
+2026-03-31 23:11:50,794 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:11:50,795 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:11:50,795 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:11:50,796 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:11:50,797 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:16:06,415 [INFO] src.rag_pipeline: RAG query: 'when next sem starts'
+2026-03-31 23:16:06,416 [INFO] src.retriever: Retrieving for: 'when next sem starts'
+2026-03-31 23:17:28,226 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 23:17:28,237 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-31 23:17:28,237 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 23:17:29,705 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-31 23:17:52,744 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:17:52,745 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:17:52,746 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:17:52,747 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:17:52,748 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:15,846 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:15,846 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:15,847 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:15,848 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:15,849 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:17,441 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:17,443 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:17,443 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:17,444 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:17,445 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,219 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,220 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,221 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,222 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,223 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,596 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,597 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,598 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,599 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:18,600 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:19,617 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:19,618 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:19,619 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:19,620 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:19,621 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:21,902 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:21,903 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:21,903 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:21,904 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:21,905 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:24,395 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:24,396 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:24,396 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:24,398 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:24,398 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:30,758 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:30,759 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:30,760 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:30,761 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:30,762 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:31,268 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:31,269 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:31,270 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:31,270 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:31,271 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:32,791 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:32,791 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:32,792 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:32,793 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:18:32,793 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.000 R=0.000 F1=0.000
+2026-03-31 23:27:15,543 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-03-31 23:27:16,855 [INFO] utils.loaders: Total blocks loaded: 26
+2026-03-31 23:27:16,855 [INFO] src.chunking: Total chunks: 43
+2026-03-31 23:27:16,856 [INFO] src.embeddings: Embedding 43 chunks...
+2026-03-31 23:27:43,014 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 23:27:43,021 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-31 23:27:43,021 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 23:27:45,549 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-03-31 23:27:45,559 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-03-31 23:27:45,560 [INFO] src.ingest: Keyword index built.
+2026-03-31 23:27:45,576 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-03-31 23:33:17,127 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-03-31 23:33:17,733 [INFO] utils.loaders: Total blocks loaded: 26
+2026-03-31 23:33:17,734 [INFO] src.chunking: Total chunks: 43
+2026-03-31 23:33:17,734 [INFO] src.embeddings: Embedding 43 chunks...
+2026-03-31 23:33:39,727 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 23:33:39,735 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-03-31 23:33:39,735 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-03-31 23:33:41,988 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-03-31 23:33:41,998 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-03-31 23:33:41,999 [INFO] src.ingest: Keyword index built.
+2026-03-31 23:33:42,028 [INFO] src.ingest: Done. Total chunks in store: 129
+2026-03-31 23:34:25,993 [INFO] src.rag_pipeline: RAG query: 'when next sem starts'
+2026-03-31 23:34:25,994 [INFO] src.retriever: Retrieving for: 'when next sem starts'
+2026-03-31 23:34:26,087 [INFO] src.retriever: Retrieved 5 chunks
+2026-03-31 23:34:31,869 [INFO] src.rag_pipeline: RAG query: 'when next sem starts'
+2026-03-31 23:34:32,997 [INFO] src.rag_pipeline: RAG query: 'when next sem starts'
+2026-03-31 23:34:33,359 [INFO] src.rag_pipeline: RAG query: 'when next sem starts'
+2026-03-31 23:34:33,706 [INFO] src.rag_pipeline: RAG query: 'when next sem starts'
+2026-03-31 23:34:35,486 [INFO] src.rag_pipeline: RAG query: 'when next sem starts'
+2026-03-31 23:34:35,819 [INFO] src.rag_pipeline: RAG query: 'when next sem starts'
+2026-03-31 23:34:44,074 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.400 R=2.000 F1=0.667
+2026-03-31 23:34:44,075 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.600 R=3.000 F1=1.000
+2026-03-31 23:34:44,076 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.600 R=3.000 F1=1.000
+2026-03-31 23:34:44,077 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.400 R=1.000 F1=0.571
+2026-03-31 23:34:44,078 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.400 R=2.000 F1=0.667
+2026-04-01 18:06:49,707 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:06:50,646 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:06:50,647 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:06:50,647 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:07:16,424 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:07:16,783 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:07:16,784 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:07:16,785 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:08:39,631 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:08:39,632 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:08:39,652 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 18:08:39,653 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 18:08:39,653 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:08:39,654 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:08:46,638 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:08:46,646 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:08:46,646 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:08:46,647 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:08:46,657 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:08:46,662 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:08:46,758 [INFO] src.ingest: Done. Total chunks in store: 215
+2026-04-01 18:08:46,761 [INFO] src.ingest: Done. Total chunks in store: 215
+2026-04-01 18:09:15,417 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:09:15,596 [INFO] src.vector_store: Collection reset.
+2026-04-01 18:09:15,909 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:09:15,910 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:09:15,911 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:09:18,259 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:09:18,270 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:09:18,270 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:09:18,370 [INFO] src.ingest: Done. Total chunks in store: 43
+2026-04-01 18:09:59,735 [INFO] src.rag_pipeline: RAG query: 'library fine rules'
+2026-04-01 18:09:59,735 [INFO] src.retriever: Retrieving for: 'library fine rules'
+2026-04-01 18:10:00,095 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 18:10:42,050 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:10:42,488 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:10:42,489 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:10:42,489 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:10:44,366 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:10:44,375 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:10:44,376 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:10:44,455 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 18:10:50,821 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:10:50,957 [INFO] src.vector_store: Collection reset.
+2026-04-01 18:10:51,249 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:10:51,250 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:10:51,250 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:10:53,346 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:10:53,352 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:10:53,353 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:10:53,455 [INFO] src.ingest: Done. Total chunks in store: 43
+2026-04-01 18:16:59,588 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:17:00,297 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:17:00,297 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:17:00,297 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:17:29,649 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:17:29,661 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 18:17:29,662 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:17:33,692 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:17:33,716 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:17:33,717 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:17:33,817 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 18:20:07,652 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:20:09,388 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:20:09,389 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:20:09,389 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:20:51,513 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:20:51,523 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 18:20:51,524 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:20:54,701 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:20:54,712 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:20:54,712 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:20:54,804 [INFO] src.ingest: Done. Total chunks in store: 129
+2026-04-01 18:23:25,519 [INFO] __main__: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:23:26,907 [INFO] src.vector_store: Collection reset.
+2026-04-01 18:23:27,461 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:23:27,462 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:23:27,462 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:24:39,829 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:24:39,834 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 18:24:39,835 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:24:42,212 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:24:42,218 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:24:42,219 [INFO] __main__: Keyword index built.
+2026-04-01 18:24:42,307 [INFO] __main__: Done. Total chunks in store: 43
+2026-04-01 18:25:18,427 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:25:19,894 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:25:19,895 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:25:19,896 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:25:52,660 [INFO] src.embeddings: Loading embedding model: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:25:52,665 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 18:25:52,666 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 18:25:55,032 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:25:55,040 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:25:55,041 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:25:55,134 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 18:26:28,080 [INFO] src.ingest: Starting ingestion from: D:\Capstone\college_rag_assistant\data
+2026-04-01 18:26:28,207 [INFO] src.vector_store: Collection reset.
+2026-04-01 18:26:28,479 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 18:26:28,480 [INFO] src.chunking: Total chunks: 43
+2026-04-01 18:26:28,481 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 18:26:30,393 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 18:26:30,398 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 18:26:30,399 [INFO] src.ingest: Keyword index built.
+2026-04-01 18:26:30,494 [INFO] src.ingest: Done. Total chunks in store: 43
+2026-04-01 18:27:29,692 [INFO] src.rag_pipeline: RAG query: 'Scholarships for 2nd year?
+'
+2026-04-01 18:27:29,693 [INFO] src.retriever: Retrieving for: 'Scholarships for 2nd year?
+'
+2026-04-01 18:27:29,898 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 18:27:47,150 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.400 R=2.000 F1=0.667
+2026-04-01 18:27:47,151 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.600 R=3.000 F1=1.000
+2026-04-01 18:27:47,152 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.600 R=3.000 F1=1.000
+2026-04-01 18:27:47,153 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.400 R=1.000 F1=0.571
+2026-04-01 18:27:47,154 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.400 R=2.000 F1=0.667
+2026-04-01 18:28:23,489 [INFO] src.rag_pipeline: RAG query: 'Library fine rules?
+'
+2026-04-01 18:28:23,489 [INFO] src.retriever: Retrieving for: 'Library fine rules?
+'
+2026-04-01 18:28:23,613 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 18:28:42,742 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.400 R=2.000 F1=0.667
+2026-04-01 18:28:42,743 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.600 R=3.000 F1=1.000
+2026-04-01 18:28:42,745 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.600 R=3.000 F1=1.000
+2026-04-01 18:28:42,746 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.400 R=1.000 F1=0.571
+2026-04-01 18:28:42,746 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.400 R=2.000 F1=0.667
+2026-04-01 18:32:08,798 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.400 R=2.000 F1=0.667
+2026-04-01 18:32:08,799 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.600 R=3.000 F1=1.000
+2026-04-01 18:32:08,800 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.600 R=3.000 F1=1.000
+2026-04-01 18:32:08,801 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.400 R=1.000 F1=0.571
+2026-04-01 18:32:08,802 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.400 R=2.000 F1=0.667
+2026-04-01 21:29:22,625 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 21:29:23,599 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 21:29:23,600 [INFO] src.chunking: Total chunks: 43
+2026-04-01 21:29:23,600 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 21:30:08,799 [INFO] src.embeddings: Loading embedding model: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 21:30:08,805 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 21:30:08,805 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 21:30:12,302 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 21:30:12,310 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 21:30:12,310 [INFO] src.ingest: Keyword index built.
+2026-04-01 21:30:12,397 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 21:37:50,974 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 21:37:52,076 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 21:37:52,077 [INFO] src.chunking: Total chunks: 43
+2026-04-01 21:37:52,077 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 21:40:31,598 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 21:40:32,825 [INFO] src.vector_store: Collection reset.
+2026-04-01 21:40:34,917 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 21:40:34,918 [INFO] src.chunking: Total chunks: 43
+2026-04-01 21:40:34,918 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 21:42:00,927 [INFO] src.embeddings: Loading embedding model: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 21:42:00,932 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 21:42:00,932 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 21:42:04,947 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 21:42:04,962 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 21:42:04,962 [INFO] src.ingest: Keyword index built.
+2026-04-01 21:42:05,009 [INFO] src.ingest: Done. Total chunks in store: 43
+2026-04-01 21:42:25,204 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 21:42:26,739 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 21:42:26,740 [INFO] src.chunking: Total chunks: 43
+2026-04-01 21:42:26,741 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 21:43:54,055 [INFO] src.embeddings: Loading embedding model: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 21:43:54,068 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 21:43:54,068 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 21:43:58,476 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 21:43:58,487 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 21:43:58,488 [INFO] src.ingest: Keyword index built.
+2026-04-01 21:43:58,510 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 21:45:07,434 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.400 R=2.000 F1=0.667
+2026-04-01 21:45:07,436 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.600 R=3.000 F1=1.000
+2026-04-01 21:45:07,436 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.600 R=3.000 F1=1.000
+2026-04-01 21:45:07,437 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.400 R=1.000 F1=0.571
+2026-04-01 21:45:07,438 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.400 R=2.000 F1=0.667
+2026-04-01 21:45:27,687 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.400 R=2.000 F1=0.667
+2026-04-01 21:45:27,688 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.600 R=3.000 F1=1.000
+2026-04-01 21:45:27,689 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.600 R=3.000 F1=1.000
+2026-04-01 21:45:27,689 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.400 R=1.000 F1=0.571
+2026-04-01 21:45:27,690 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.400 R=2.000 F1=0.667
+2026-04-01 21:46:18,652 [INFO] src.rag_pipeline: RAG query: 'library fine rules
+'
+2026-04-01 21:46:18,653 [INFO] src.retriever: Retrieving for: 'library fine rules
+'
+2026-04-01 21:46:18,768 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 21:53:26,840 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 21:53:27,870 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 21:53:27,871 [INFO] src.chunking: Total chunks: 43
+2026-04-01 21:53:27,871 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 21:54:09,445 [INFO] src.embeddings: Loading embedding model: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 21:54:09,459 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 21:54:09,459 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 21:54:13,900 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 21:54:13,909 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 21:54:13,909 [INFO] src.ingest: Keyword index built.
+2026-04-01 21:54:14,018 [INFO] src.ingest: Done. Total chunks in store: 129
+2026-04-01 22:01:02,546 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 22:01:03,617 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 22:01:03,618 [INFO] src.chunking: Total chunks: 43
+2026-04-01 22:01:03,619 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 22:01:19,449 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 22:01:19,824 [INFO] src.vector_store: Collection reset.
+2026-04-01 22:01:20,389 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 22:01:20,391 [INFO] src.chunking: Total chunks: 43
+2026-04-01 22:01:20,393 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 22:01:47,271 [INFO] src.embeddings: Loading embedding model: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 22:01:47,272 [INFO] src.embeddings: Loading embedding model: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 22:01:47,300 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 22:01:47,300 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 22:01:47,301 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 22:01:47,301 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 22:01:55,841 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 22:01:55,843 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 22:01:55,858 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 22:01:55,865 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 22:01:55,866 [INFO] src.ingest: Keyword index built.
+2026-04-01 22:01:55,867 [INFO] src.ingest: Keyword index built.
+2026-04-01 22:01:56,041 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 22:01:56,044 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 22:10:31,556 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.400 R=2.000 F1=0.667
+2026-04-01 22:10:31,566 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.600 R=3.000 F1=1.000
+2026-04-01 22:10:31,569 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.600 R=3.000 F1=1.000
+2026-04-01 22:10:31,570 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.400 R=1.000 F1=0.571
+2026-04-01 22:10:31,571 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.400 R=2.000 F1=0.667
+2026-04-01 22:11:12,166 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams?
+'
+2026-04-01 22:11:12,169 [INFO] src.retriever: Retrieving for: 'Minimum attendance for exams?
+'
+2026-04-01 22:11:12,458 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 22:15:35,389 [INFO] src.rag_pipeline: RAG query: 'minimum attendance for exams?
+'
+2026-04-01 22:15:35,391 [INFO] src.retriever: Retrieving for: 'minimum attendance for exams?
+'
+2026-04-01 22:15:35,584 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 22:18:49,269 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams'
+2026-04-01 22:18:49,270 [INFO] src.retriever: Retrieving for: 'Minimum attendance for exams'
+2026-04-01 22:18:49,464 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 22:22:02,745 [INFO] src.rag_pipeline: RAG query: 'Library fine rules?
+'
+2026-04-01 22:22:02,746 [INFO] src.retriever: Retrieving for: 'Library fine rules?
+'
+2026-04-01 22:22:03,003 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 22:24:18,745 [INFO] src.rag_pipeline: RAG query: 'Minimum attendance for exams?'
+2026-04-01 22:24:18,746 [INFO] src.retriever: Retrieving for: 'Minimum attendance for exams?'
+2026-04-01 22:24:18,960 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 22:31:26,025 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 22:31:26,220 [INFO] src.vector_store: Collection reset.
+2026-04-01 22:31:26,619 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 22:31:26,620 [INFO] src.chunking: Total chunks: 43
+2026-04-01 22:31:26,620 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 22:31:29,527 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 22:31:29,534 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 22:31:29,534 [INFO] src.ingest: Keyword index built.
+2026-04-01 22:31:29,639 [INFO] src.ingest: Done. Total chunks in store: 43
+2026-04-01 22:32:33,217 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 22:32:33,709 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 22:32:33,710 [INFO] src.chunking: Total chunks: 43
+2026-04-01 22:32:33,711 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 22:32:36,902 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 22:32:36,916 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 22:32:36,917 [INFO] src.ingest: Keyword index built.
+2026-04-01 22:32:37,100 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 22:35:01,022 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 22:35:01,487 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 22:35:01,488 [INFO] src.chunking: Total chunks: 43
+2026-04-01 22:35:01,489 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 22:35:02,657 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 22:35:03,316 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 22:35:03,320 [INFO] src.chunking: Total chunks: 43
+2026-04-01 22:35:03,321 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 22:35:05,620 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 22:35:05,634 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 22:35:05,636 [INFO] src.ingest: Keyword index built.
+2026-04-01 22:35:05,763 [INFO] src.ingest: Done. Total chunks in store: 129
+2026-04-01 22:35:07,020 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 22:35:07,029 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 22:35:07,029 [INFO] src.ingest: Keyword index built.
+2026-04-01 22:35:07,086 [INFO] src.ingest: Done. Total chunks in store: 172
+2026-04-01 22:35:45,245 [INFO] src.rag_pipeline: RAG query: 'key features of x.25'
+2026-04-01 22:35:45,246 [INFO] src.retriever: Retrieving for: 'key features of x.25'
+2026-04-01 22:35:45,416 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 22:36:04,939 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.400 R=2.000 F1=0.667
+2026-04-01 22:36:04,946 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.600 R=3.000 F1=1.000
+2026-04-01 22:36:04,950 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.600 R=3.000 F1=1.000
+2026-04-01 22:36:04,951 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.400 R=1.000 F1=0.571
+2026-04-01 22:36:04,956 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.400 R=2.000 F1=0.667
+2026-04-01 22:45:26,766 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 22:45:27,634 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 22:45:27,634 [INFO] src.chunking: Total chunks: 43
+2026-04-01 22:45:27,635 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 22:46:05,172 [INFO] src.embeddings: Loading embedding model: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 22:46:05,190 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 22:46:05,191 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 22:46:08,981 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 22:46:08,991 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 22:46:08,991 [INFO] src.ingest: Keyword index built.
+2026-04-01 22:46:09,086 [INFO] src.ingest: Done. Total chunks in store: 215
+2026-04-01 22:46:28,766 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.333 R=1.000 F1=0.500
+2026-04-01 22:46:28,767 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.333 R=1.000 F1=0.500
+2026-04-01 22:46:28,767 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.500 R=1.000 F1=0.667
+2026-04-01 22:46:28,768 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.500 R=0.500 F1=0.500
+2026-04-01 22:46:28,769 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.333 R=1.000 F1=0.500
+2026-04-01 22:47:50,488 [INFO] src.rag_pipeline: RAG query: 'how many subjects are there'
+2026-04-01 22:47:50,489 [INFO] src.retriever: Retrieving for: 'how many subjects are there'
+2026-04-01 22:47:50,712 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 22:52:09,118 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 22:52:09,534 [INFO] src.vector_store: Collection reset.
+2026-04-01 22:52:09,989 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 22:52:09,990 [INFO] src.chunking: Total chunks: 43
+2026-04-01 22:52:09,990 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 22:52:13,337 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 22:52:13,353 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 22:52:13,354 [INFO] src.ingest: Keyword index built.
+2026-04-01 22:52:13,484 [INFO] src.ingest: Done. Total chunks in store: 43
+2026-04-01 22:55:47,462 [INFO] src.rag_pipeline: RAG query: 'how many subjects are there'
+2026-04-01 23:08:49,530 [INFO] src.rag_pipeline: RAG query: 'how many subjects are there
+'
+2026-04-01 23:08:49,532 [INFO] src.retriever: Retrieving for: 'how many subjects are there
+'
+2026-04-01 23:08:49,812 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 23:12:32,348 [INFO] src.rag_pipeline: RAG query: 'how many days can i take leave'
+2026-04-01 23:12:32,350 [INFO] src.retriever: Retrieving for: 'how many days can i take leave'
+2026-04-01 23:12:32,566 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 23:17:21,034 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 23:17:21,233 [INFO] src.vector_store: Collection reset.
+2026-04-01 23:17:21,572 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 23:17:21,573 [INFO] src.chunking: Total chunks: 43
+2026-04-01 23:17:21,573 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 23:17:24,039 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 23:17:24,044 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 23:17:24,045 [INFO] src.ingest: Keyword index built.
+2026-04-01 23:17:24,140 [INFO] src.ingest: Done. Total chunks in store: 43
+2026-04-01 23:19:25,180 [INFO] src.evaluation: Query: 'minimum attendance percentage semester exams' | P=0.333 R=1.000 F1=0.500
+2026-04-01 23:19:25,180 [INFO] src.evaluation: Query: 'scholarship second year GPA merit' | P=0.333 R=1.000 F1=0.500
+2026-04-01 23:19:25,181 [INFO] src.evaluation: Query: 'placement backlog eligibility campus' | P=0.500 R=1.000 F1=0.667
+2026-04-01 23:19:25,181 [INFO] src.evaluation: Query: 'library fine late return book' | P=0.500 R=0.500 F1=0.500
+2026-04-01 23:19:25,182 [INFO] src.evaluation: Query: 'semester start date academic calendar' | P=0.333 R=1.000 F1=0.500
+2026-04-01 23:20:51,703 [INFO] src.rag_pipeline: RAG query: 'what are the subjects in this semester'
+2026-04-01 23:20:51,703 [INFO] src.retriever: Retrieving for: 'what are the subjects in this semester'
+2026-04-01 23:20:51,877 [INFO] src.retriever: Retrieved 5 chunks
+2026-04-01 23:26:29,055 [INFO] src.rag_pipeline: RAG query: 'what are the subjects in this semester'
+2026-04-01 23:33:02,134 [INFO] src.rag_pipeline: RAG query: 'what are the subjects in this semester'
+2026-04-01 23:33:45,505 [INFO] src.ingest: Starting ingestion from: D:\Capstone\existing'\college_rag_assistant\data
+2026-04-01 23:33:46,025 [INFO] utils.loaders: Total blocks loaded: 26
+2026-04-01 23:33:46,026 [INFO] src.chunking: Total chunks: 43
+2026-04-01 23:33:46,026 [INFO] src.embeddings: Embedding 43 chunks...
+2026-04-01 23:34:09,724 [INFO] src.embeddings: Loading embedding model: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 23:34:09,738 [INFO] sentence_transformers.SentenceTransformer: Use pytorch device_name: cpu
+2026-04-01 23:34:09,739 [INFO] sentence_transformers.SentenceTransformer: Load pretrained SentenceTransformer: D:\Capstone\existing'\college_rag_assistant\models\all-MiniLM-L6-v2
+2026-04-01 23:34:12,776 [INFO] src.vector_store: Added 43 chunks to ChromaDB.
+2026-04-01 23:34:12,782 [INFO] src.keyword_search: Index built: 528 terms, 43 documents
+2026-04-01 23:34:12,783 [INFO] src.ingest: Keyword index built.
+2026-04-01 23:34:12,859 [INFO] src.ingest: Done. Total chunks in store: 86
+2026-04-01 23:34:22,829 [INFO] src.rag_pipeline: RAG query: 'what are the subjects in this semester'
+2026-04-01 23:34:22,829 [INFO] src.retriever: Retrieving for: 'what are the subjects in this semester'
+2026-04-01 23:34:23,055 [INFO] src.retriever: Retrieved 5 chunks

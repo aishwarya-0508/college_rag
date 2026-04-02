@@ -2,10 +2,31 @@ import os, logging
 from pathlib import Path
 logger = logging.getLogger(__name__)
 
+def _infer_category(filename):
+    name = filename.lower()
+    mapping = {
+        "exam": ["exam", "attendance", "syllabus", "academic", "calendar"],
+        "hostel": ["hostel", "mess", "warden", "accommodation"],
+        "fees": ["fee", "fees", "tuition", "payment", "penalty", "fine"],
+        "scholarship": ["scholarship", "stipend", "aid", "merit"],
+        "placement": ["placement", "campus", "company", "internship", "job"],
+    }
+    for category, keywords in mapping.items():
+        if any(k in name for k in keywords):
+            return category
+    return "general"
+
+def _infer_year(filename):
+    for token in filename.replace("-", "_").split("_"):
+        if token.isdigit() and len(token) == 4:
+            return token
+    return ""
+
 def _base_meta(filepath):
     p = Path(filepath)
     return {"document_name": p.name, "document_type": p.suffix.lstrip(".").upper(),
-            "department": "General", "year": "", "version": "1.0",
+            "department": "General", "year": _infer_year(p.stem), "version": "1.0",
+            "category": _infer_category(p.name),
             "last_updated": "", "page_number": 1}
 
 def load_pdf(filepath):
